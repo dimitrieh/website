@@ -4,7 +4,7 @@ title: "FlowFuse 2.27: Integrated Editor in Remote Instances & Context-Aware Flo
 subtitle: "A more consistent Node-RED experience across environments and deeper live context for FlowFuse Expert."
 description: "FlowFuse 2.27 improves Remote workflows, simplifies rollback in developer mode, and adds a context-aware FlowFuse Expert."
 date: 2026-02-12
-authors: ["jamie-strusz"]
+authors: ["jamie-strusz", "dimitrie-hoekstra"]
 image: /blog/2026/02/images/flowfuse-release-2-27.png
 tags:
    - flowfuse

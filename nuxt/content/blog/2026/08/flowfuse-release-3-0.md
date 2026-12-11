@@ -4,7 +4,7 @@ title: "FlowFuse 3.0: Build, deploy, and govern — matched to how you run"
 subtitle: "New FlowFuse products, new AI tooling, an updated Dashboard experience, and more"
 description: "FlowFuse 3.0 introduces Edge, Hub, and Fleet for Node-RED, opens FlowFuse to your own AI agent, and ships new Node-RED Dashboard themes. The latest Node-RED news."
 date: 2026-08-27
-authors: ["jamie-strusz"]
+authors: ["jamie-strusz", "dimitrie-hoekstra"]
 image: /blog/2026/08/images/flowfuse-release-3-0.jpg
 video: Q9KkSIp71Wg
 tags:
